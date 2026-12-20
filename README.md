@@ -4,6 +4,21 @@ Zero-dependency Node.js CLI for **AI Search & GEO Readiness Audits** via [GeoPul
 
 Check `robots.txt` access for `OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`, and `GPTBot`, validate & **auto-generate `/llms.txt`**, detect JS-only blank shells, inspect JSON-LD graphs, check WAF challenge risk, and run side-by-side competitor GEO comparisons.
 
+
+## Live Top-50 SaaS AI-Search Benchmark (2026)
+
+Explore our live **Dec 20, 2026** scan of 50 major SaaS, DevTools & AI sites at **[geopulse.creasework.com/benchmark](https://geopulse.creasework.com/benchmark)**:
+- **Automation & No-Code** led (#1, avg `91/100`, `0/10` blocking bots) — **`zapier.com` (`A+ 98`)**, **`make.com` (`A+ 96`)**, **`hubspot.com` (`A+ 96`)**
+- **AI & Productivity** ranked last (avg `75/100`, `5/10` missing `/llms.txt`, `3/10` blocking bots) — **`openai.com` (`D 59`)**, **`anthropic.com` (`C 66`)**, **`figma.com` (`D 62`, blocks 4 bots)**
+
+### Embeddable Live AI-Search Badge
+
+[![AI-Search Ready](https://geopulse.creasework.com/badge/stripe.com.svg)](https://geopulse.creasework.com/score/stripe.com)
+
+```markdown
+[![AI-Search Ready](https://geopulse.creasework.com/badge/stripe.com.svg)](https://geopulse.creasework.com/score/stripe.com)
+```
+
 ## Quick Start
 
 ```bash
@@ -37,7 +52,7 @@ node geopulse.js compare https://yoursite.com https://competitor.com --json
 | **Pro** *(Most Popular)* | **€79/mo** | €790/yr | More domains + **competitor compare API** (`POST /v1/compare`) + MCP |
 | **Agency** | **€199/mo** | €1,990/yr | Multi-client monitoring & white-label printable GEO reports |
 
-**1-Click Subscribe (mints API key automatically):** [Starter €29/mo](https://geopulse.creasework.com/buy/instant?pack=starter_monthly&ref=github) · [**Pro €79/mo**](https://geopulse.creasework.com/buy/instant?pack=pro_monthly&ref=github) · [Agency €199/mo](https://geopulse.creasework.com/buy/instant?pack=agency_monthly&ref=github) · [All plans & live demo](https://geopulse.creasework.com/pricing)
+**Plans (20% off first 3 mo auto-applied via `FOUNDING20`):** [Starter €29/mo](https://geopulse.creasework.com/pricing?ref=github) · [**Pro €79/mo**](https://geopulse.creasework.com/pricing?ref=github) · [Agency €199/mo](https://geopulse.creasework.com/pricing?ref=github) · [All plans & live demo](https://geopulse.creasework.com/pricing)
 
 ## Support & License
 

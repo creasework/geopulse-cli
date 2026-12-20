@@ -1,0 +1,30 @@
+{
+  "name": "geopulse-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI for AI Search & GEO Readiness Audits, AI-bot robots.txt checks, /llms.txt generation & competitor GEO comparison via GeoPulse (Creasework).",
+  "bin": {
+    "geopulse": "./geopulse.js"
+  },
+  "main": "./geopulse.js",
+  "files": [
+    "geopulse.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "geo",
+    "ai-seo",
+    "llms-txt",
+    "robots-txt",
+    "chatgpt",
+    "perplexity",
+    "claudebot",
+    "json-ld",
+    "cli"
+  ],
+  "author": "Creasework <hello@creasework.com>",
+  "homepage": "https://geopulse.creasework.com",
+  "license": "MIT"
+}

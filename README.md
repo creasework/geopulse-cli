@@ -45,14 +45,15 @@ node geopulse.js compare https://yoursite.com https://competitor.com --json
 
 ## Pricing (EUR — 2 Months Free on Annual)
 
-| Plan | Monthly | Annual | Highlights |
+| Plan | Monthly *(FOUNDING20 × 3 mo)* | Annual | Highlights |
 | :--- | ---: | ---: | :--- |
-| **Free** | €0 | €0 | Instant key (`POST /v1/keys/free`), 7-pillar audit & `/llms.txt` generator |
-| **Starter** | **€29/mo** | €290/yr | Continuous GEO regression monitoring & webhook/Slack/Discord alerts |
-| **Pro** *(Most Popular)* | **€79/mo** | €790/yr | More domains + **competitor compare API** (`POST /v1/compare`) + MCP |
-| **Agency** | **€199/mo** | €1,990/yr | Multi-client monitoring & white-label printable GEO reports |
+| **Free** | €0 | €0 | **15 audits/mo**, instant key (`POST /v1/keys/free`), 7-pillar audit & `/llms.txt` generator |
+| **Solo** | **€7.20/mo** *(reg. €9)* | €90/yr | **2 domains daily**, **150 audits/mo** |
+| **Starter** | **€23.20/mo** *(reg. €29)* | €290/yr | Continuous GEO regression monitoring & webhook/Slack/Discord alerts |
+| **Pro** *(Most Popular)* | **€63.20/mo** *(reg. €79)* | €790/yr | More domains + **competitor compare API** (`POST /v1/compare`) + MCP |
+| **Agency** | **€159.20/mo** *(reg. €199)* | €1,990/yr | Multi-client monitoring & white-label printable GEO reports |
 
-**Plans (20% off first 3 mo auto-applied via `FOUNDING20`):** [Starter €29/mo](https://geopulse.creasework.com/pricing?ref=github) · [**Pro €79/mo**](https://geopulse.creasework.com/pricing?ref=github) · [Agency €199/mo](https://geopulse.creasework.com/pricing?ref=github) · [All plans & live demo](https://geopulse.creasework.com/pricing)
+**Plans (20% off first 3 mo auto-applied via `FOUNDING20`):** [Solo €7.20/mo](https://geopulse.creasework.com/pricing?ref=github) · [Starter €23.20/mo](https://geopulse.creasework.com/pricing?ref=github) · [**Pro €63.20/mo**](https://geopulse.creasework.com/pricing?ref=github) · [Agency €159.20/mo](https://geopulse.creasework.com/pricing?ref=github) · [All plans & live demo](https://geopulse.creasework.com/pricing)
 
 ## Support & License
 

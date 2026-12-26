@@ -2,14 +2,13 @@
 'use strict';
 // Zero-dependency CLI for GeoPulse (Creasework — https://geopulse.creasework.com).
 // Audits AI-bot robots.txt access, validates & generates /llms.txt, checks JS-free extractability
-// & JSON-LD graphs, and compares your site side-by-side against a competitor.
+// & JSON-LD graphs, and compares your site side-by-side against a competitor. Zero LLM calls.
 
 const fs = require('fs');
 
 const DEFAULT_BASE = 'https://geopulse.creasework.com';
-const STARTER_URL = `${DEFAULT_BASE}/pricing?ref=github`;
-const PRO_URL = `${DEFAULT_BASE}/pricing?ref=github`;
-const AGENCY_URL = `${DEFAULT_BASE}/pricing?ref=github`;
+const PRICING_URL = `${DEFAULT_BASE}/pricing?ref=github`;
+const SUITE_PRICING_URL = 'https://creasework.com/pricing/';
 
 function parseArgs(argv) {
   const pos = [];
@@ -36,8 +35,9 @@ function requireKey(flags) {
   const k = String(flags['api-key'] || process.env.GEOPULSE_API_KEY || '').trim();
   if (!k) {
     console.error('Missing API key. Pass --api-key KEY or set GEOPULSE_API_KEY.');
-    console.error('Free key (no signup): geopulse free-key');
-    console.error(`Starter €29/mo: ${STARTER_URL}`);
+    console.error('Free key (15 audits/mo, no signup): geopulse free-key');
+    console.error(`Solo €7.20/mo (150 audits + 2 daily domains, FOUNDING20): ${PRICING_URL}`);
+    console.error(`Builder Pass €23.20/mo (all 7 APIs / 83 MCP tools, 7/7 instant): ${SUITE_PRICING_URL}`);
     process.exit(1);
   }
   return k;
@@ -51,7 +51,7 @@ function printHttpError(status, body, label) {
   } catch {}
   console.error(`Error (${label}, HTTP ${status}): ${msg}`);
   if (status === 401 || status === 402 || status === 429) {
-    console.error(`Upgrade (2 mo free annual): Starter €29/mo ${STARTER_URL} | Pro €79/mo (Compare API) ${PRO_URL}`);
+    console.error(`Upgrade (FOUNDING20 -20% × 3 mo): Solo €7.20/mo / Pro (Compare API) ${PRICING_URL} | Builder Pass €23.20/mo (7/7 instant) ${SUITE_PRICING_URL}`);
   }
 }
 
@@ -77,7 +77,7 @@ function usage() {
   console.log(`geopulse-cli — AI Search & GEO Readiness Auditor (Creasework)
 
 Usage:
-  geopulse free-key                                       Mint a free API key
+  geopulse free-key                                       Mint a free API key (15 audits/mo)
   geopulse audit <url> [--json]                           Run 7-pillar AI search / GEO audit
   geopulse llms-txt <url> [--out llms.txt]                Auto-generate a ready-to-paste /llms.txt
   geopulse compare <your-url> <competitor-url> [--json]   Side-by-side GEO gap audit (Pro/Agency)
@@ -87,10 +87,11 @@ Env:
   GEOPULSE_API_KEY   Your GeoPulse API key
   GEOPULSE_BASE_URL  Override API base URL (default ${DEFAULT_BASE})
 
-Plans (2 mo free annual):
-  Starter €29/mo   ${STARTER_URL}
-  Pro     €79/mo   ${PRO_URL}
-  Agency  €199/mo  ${AGENCY_URL}`);
+Plans (FOUNDING20 -20% × 3 mo auto-applied; 2 mo free annual):
+  Solo    €7.20/mo  (reg. €9,  150 audits + 2 daily domains)  ${PRICING_URL}
+  Starter €23.20/mo (reg. €29, 500 audits + 5 domains)        ${PRICING_URL}
+  Pro     €63.20/mo (reg. €79, 2,500 audits + Compare API)    ${PRICING_URL}
+  Builder €23.20/mo (all 7 APIs / 83 MCP tools, 7/7 instant)  ${SUITE_PRICING_URL}`);
 }
 
 async function main() {

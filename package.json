@@ -22,6 +22,8 @@
     "perplexity",
     "claudebot",
     "json-ld",
+    "model-context-protocol",
+    "mcp-server",
     "cli"
   ],
   "author": "Creasework <hello@creasework.com>",

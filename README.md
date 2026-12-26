@@ -1,9 +1,8 @@
 # geopulse-cli
 
-Zero-dependency Node.js CLI for **AI Search & GEO Readiness Audits** via [GeoPulse](https://geopulse.creasework.com) (Creasework) — zero third-party LLM/AI API calls, processed on Creasework's dedicated server (OVHcloud Canada).
+Zero-dependency Node.js CLI for **AI Search & GEO Readiness Audits** via [GeoPulse](https://geopulse.creasework.com) (Creasework) — zero third-party LLM/AI API calls, processed on Creasework's dedicated server (**OVHcloud Canada**).
 
 Check `robots.txt` access for `OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`, and `GPTBot`, validate & **auto-generate `/llms.txt`**, detect JS-only blank shells, inspect JSON-LD graphs, check WAF challenge risk, and run side-by-side competitor GEO comparisons.
-
 
 ## Live Top-50 SaaS AI-Search Benchmark (2026)
 
@@ -22,7 +21,7 @@ Explore our live **Dec 20, 2026** scan of 50 major SaaS, DevTools & AI sites at 
 ## Quick Start
 
 ```bash
-# 1. Mint a free API key
+# 1. Mint a free API key (15 audits/mo, no signup)
 node geopulse.js free-key
 export GEOPULSE_API_KEY="YOUR_KEY"
 
@@ -38,22 +37,25 @@ node geopulse.js compare https://yoursite.com https://competitor.com --json
 
 *(Or link globally with `npm link` to run `geopulse ...` directly.)*
 
-## Remote MCP Server & GitHub Action
+## Remote MCP Server (7 Tools, OAuth 2.1), GitHub Action & Free SVG Badges
 
-- **MCP Server:** `https://geopulse.creasework.com/mcp` ([setup guide](https://geopulse.creasework.com/mcp-server))
+- **Remote MCP (7 tools, OAuth 2.1 + PKCE S256):** `https://geopulse.creasework.com/mcp` ([setup guide](https://geopulse.creasework.com/mcp-server))
 - **GitHub Action:** [`creasework/geopulse-action`](https://github.com/creasework/geopulse-action) (`uses: creasework/geopulse-action@v1`)
+- **Free Live README SVG Badges (zero login):** `https://creasework.com/badges/`
 
-## Pricing (EUR — 2 Months Free on Annual)
+## Pricing (EUR — `FOUNDING20` -20% × 3 mo Auto-Applied · Annual = 2 Months Free)
 
-| Plan | Monthly *(FOUNDING20 × 3 mo)* | Annual | Highlights |
-| :--- | ---: | ---: | :--- |
-| **Free** | €0 | €0 | **15 audits/mo**, instant key (`POST /v1/keys/free`), 7-pillar audit & `/llms.txt` generator |
-| **Solo** | **€7.20/mo** *(reg. €9)* | €90/yr | **2 domains daily**, **150 audits/mo** |
-| **Starter** | **€23.20/mo** *(reg. €29)* | €290/yr | Continuous GEO regression monitoring & webhook/Slack/Discord alerts |
-| **Pro** *(Most Popular)* | **€63.20/mo** *(reg. €79)* | €790/yr | More domains + **competitor compare API** (`POST /v1/compare`) + MCP |
-| **Agency** | **€159.20/mo** *(reg. €199)* | €1,990/yr | Multi-client monitoring & white-label printable GEO reports |
+| Plan | Founding (`× 3 mo`) | Regular Monthly | Annual | Highlights |
+| :--- | ---: | ---: | ---: | :--- |
+| **Free** | €0 | €0 | €0 | **15 audits/mo** + 1 monitored domain (`POST /v1/keys/free`) |
+| **Solo** | **€7.20/mo** | €9/mo | €90/yr | **150 audits/mo** + 2 daily domains |
+| **Starter** | **€23.20/mo** | €29/mo | €290/yr | **500 audits/mo** + 5 domains, webhook/Slack/Discord alerts |
+| **Pro** | **€63.20/mo** | €79/mo | €790/yr | **2,500 audits/mo** + 25 domains + **competitor compare API** |
+| **Agency** | **€159.20/mo** | €199/mo | €1,990/yr | **10,000 audits/mo** + 100 domains + white-label printable GEO reports |
+| **Creasework Builder Pass** *(Recommended)* | **€23.20/mo** | €29/mo | €290/yr | **All 7 Creasework APIs & 83 MCP tools** (**7/7 instant keys**) |
 
-**Plans (20% off first 3 mo auto-applied via `FOUNDING20`):** [Solo €7.20/mo](https://geopulse.creasework.com/pricing?ref=github) · [Starter €23.20/mo](https://geopulse.creasework.com/pricing?ref=github) · [**Pro €63.20/mo**](https://geopulse.creasework.com/pricing?ref=github) · [Agency €159.20/mo](https://geopulse.creasework.com/pricing?ref=github) · [All plans & live demo](https://geopulse.creasework.com/pricing)
+- **GeoPulse Plans & Live Demo:** https://geopulse.creasework.com/pricing?ref=github
+- **Builder Pass (€23.20/mo, 7/7 instant) & All-Access Agency Pass (€159.20/mo):** https://creasework.com/pricing/
 
 ## Support & License
 
